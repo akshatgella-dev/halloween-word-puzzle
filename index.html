@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halloween Word Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎃 Halloween Word Puzzle 🎃</h1>
+            <div class="game-info">
+                <div class="score">Score: <span id="score">50</span></div>
+                <div class="difficulty">
+                    <label for="difficulty-select">Difficulty:</label>
+                    <select id="difficulty-select">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="difficult">Difficult</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-area">
+                <div class="word-container">
+                    <div id="word-display"></div>
+                </div>
+                
+
+
+                <div class="game-controls">
+                    <button id="new-word-btn">New Word</button>
+                    <button id="hint-btn">Hint</button>
+                </div>
+
+                <div id="message" class="message"></div>
+                <div id="hint" class="hint"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
